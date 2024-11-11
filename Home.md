@@ -140,4 +140,5 @@ The Deeploans Data Lakehouse ETL Pipeline is licensed under the Apache 2.0 Licen
 
 Welcome! We look forward to your contributions!
 
+For issues or other information: support@algoritmica.ai 
 ---
