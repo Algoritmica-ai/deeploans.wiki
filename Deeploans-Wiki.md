@@ -1,5 +1,3 @@
-# Deeploans Wiki
-
 ---
 
 ## **Home (Overview)**
