@@ -2,7 +2,7 @@ The Makefile in this repository provides commands for setting up, building, and 
 
 ---
 
-#### **Variables**
+### **Variables**
 
 | Variable        | Description                                                                                         |
 |-----------------|-----------------------------------------------------------------------------------------------------|
@@ -21,7 +21,7 @@ The Makefile in this repository provides commands for setting up, building, and 
 
 ---
 
-#### **Targets (Commands)**
+### **Targets (Commands)**
 
 | Target                      | Description                                                                                         |
 |-----------------------------|-----------------------------------------------------------------------------------------------------|
@@ -36,30 +36,30 @@ The Makefile in this repository provides commands for setting up, building, and 
 
 ---
 
-### **Command Descriptions**
+## **Command Descriptions**
 
 Each target command has specific purposes in the ETL pipeline process:
 
-#### `help`
+### `help`
 This target prints out a list of all Makefile commands along with brief descriptions.
 
-#### `setup`
+### `setup`
 Sets up the initial environment by creating necessary GCS buckets and a Hive metastore service.
 
 - **Usage**: Run this command before other commands to set up required resources.
 
-#### `setup_phs`
+### `setup_phs`
 Sets up a Persistent History Server in GCP to store Spark job logs and monitor job history.
 
-#### `clean`
+### `clean`
 Cleans up prior build artifacts, including the `dist` and `src_with_deps` directories.
 
-#### `build`
+### `build`
 Builds the Python package with dependencies and prepares it for deployment to GCS.
 
 - **Explanation**: This target uses `poetry` to export dependencies, packages the code, and uploads it to the specified `CODE_BUCKET`.
 
-#### `run_amortisation_profile_bronze`
+### `run_amortisation_profile_bronze`
 Submits a Dataproc Serverless job to process the amortization data in the **Bronze** layer, applying profiling checks to ensure data quality.
 
 - **Parameters**:
@@ -70,15 +70,15 @@ Submits a Dataproc Serverless job to process the amortization data in the **Bron
   - `--file-key`: Specifies the file being processed (`Amortization`).
   - `--stage-name`: Defines the pipeline stage (`profile_bronze_amortisation`).
 
-#### `run_amortisation_bronze`
+### `run_amortisation_bronze`
 Processes the amortization data from the raw format into the **Bronze** layer format, applying basic transformations.
 
-#### `run_amortisation_silver`
+### `run_amortisation_silver`
 Transforms Bronze layer amortization data into **Silver** layer format, where data is cleaned and normalized for more efficient querying.
 
 ---
 
-### **Example Usage**
+## **Example Usage**
 
 To build and deploy the pipeline, you can run the following commands in order:
 
@@ -110,6 +110,6 @@ To build and deploy the pipeline, you can run the following commands in order:
 
 ---
 
-### **Notes**
+## **Notes**
 - Make sure to update the placeholders (e.g., `PROJECT_ID`, `REGION`, `RAW_BUCKET`) with your actual values.
 - Ensure `gcloud` and `poetry` are installed and configured correctly.
