@@ -1,6 +1,4 @@
----
-
-## **Home (Overview)**
+## **Overview**
 This is the main page of your Wiki and serves as an introduction.
 
 ### **Deeploans Data Lakehouse ETL Pipeline**
