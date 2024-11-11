@@ -1,4 +1,4 @@
-# SME Data Processing DAGs Overview
+# Data Processing DAGs Overview
 
 This guide details the setup, components, and execution flow of the **SME Amortization**, **SME Asset**, and **SME Deal Details** Directed Acyclic Graphs (DAGs). These DAGs are used to process, transform, and manage datasets associated with SME financial records. Each DAG is built with **Apache Airflow** to automate workflow management, leveraging **Google Cloud Dataproc** and **Google Cloud Storage** for data processing and storage, respectively.
 
