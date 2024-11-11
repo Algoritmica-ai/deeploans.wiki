@@ -8,8 +8,8 @@ This wiki provides comprehensive documentation on the Loan ETL Pipeline, which p
 2. [Dependencies](#dependencies)
 3. [Configuration](#configuration)
 4. [Pipeline Architecture](#pipeline-architecture)
-   - Bronze Processing
-   - Silver Processing
+   4.1. Bronze Processing
+   4.2. Silver Processing
 5. [Core Functions](#core-functions)
 6. [Usage Examples](#usage-examples)
 7. [References](#references)
